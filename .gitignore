@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env*.local
+.DS_Store
+
+# Next.js build output
+src/widgets/.next/
+src/widgets/node_modules/
+src/widgets/out/

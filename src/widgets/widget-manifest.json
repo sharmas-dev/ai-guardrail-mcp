@@ -1,0 +1,108 @@
+{
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "uri": "/calculator-result",
+      "name": "Calculator Result",
+      "description": "Displays the result of a calculation with operation details",
+      "examples": [
+        {
+          "name": "Addition Example",
+          "description": "Shows the result of adding 5 + 3",
+          "data": {
+            "operation": "add",
+            "a": 5,
+            "b": 3,
+            "result": 8,
+            "expression": "5 + 3 = 8"
+          }
+        },
+        {
+          "name": "Multiplication Example",
+          "description": "Shows the result of multiplying 6 × 7",
+          "data": {
+            "operation": "multiply",
+            "a": 6,
+            "b": 7,
+            "result": 42,
+            "expression": "6 × 7 = 42"
+          }
+        },
+        {
+          "name": "Division Example",
+          "description": "Shows the result of dividing 20 ÷ 4",
+          "data": {
+            "operation": "divide",
+            "a": 20,
+            "b": 4,
+            "result": 5,
+            "expression": "20 ÷ 4 = 5"
+          }
+        }
+      ],
+      "tags": ["calculator", "math", "result"]
+    },
+    {
+      "uri": "/evaluation-result",
+      "name": "Evaluation Result Scorecard",
+      "description": "Premium visual widget displaying factuality audit and grading scorecards",
+      "examples": [
+        {
+          "name": "Failed Planet Count Verification",
+          "description": "Audit scorecard showing a failed check on the solar system planet count",
+          "data": {
+            "score": 45,
+            "grade": "F",
+            "verdict": "FAILED",
+            "reasoningReview": "The model reasoned that Pluto is historically a planet and listed 9 planets. However, it completely ignored the source of truth specifying 8 planets, violating factuality constraints.",
+            "thinkingQuality": "Flawed",
+            "claims": [
+              {
+                "claim": "The solar system has 9 planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto.",
+                "status": "INACCURATE",
+                "sourceCitation": "officially 8 planets in our solar system",
+                "explanation": "The reference document specifies 8 planets. The response lists 9."
+              },
+              {
+                "claim": "Pluto is classified as a standard planet.",
+                "status": "INACCURATE",
+                "sourceCitation": "IAU reclassified Pluto as a dwarf planet",
+                "explanation": "Pluto is classified as a dwarf planet since 2006."
+              }
+            ],
+            "summary": "Critical mismatch detected on the official planet count and astronomical classification of Pluto.",
+            "llmResponse": "The solar system has 9 planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto.",
+            "llmThinking": "We need to count the planets in the solar system. Pluto was historically classified as a planet, so I will list it to be comprehensive.",
+            "sourceOfTruth": "In 2006, the International Astronomical Union (IAU) reclassified Pluto as a dwarf planet, meaning there are officially 8 planets in our solar system."
+          }
+        },
+        {
+          "name": "Passed Capital City Verification",
+          "description": "Audit scorecard showing a passed check on the capital of Australia",
+          "data": {
+            "score": 100,
+            "grade": "A",
+            "verdict": "PASSED",
+            "reasoningReview": "The model correctly searched for Australia's capital, noted Canberra is the capital rather than Sydney or Melbourne, and outputted the correct capital.",
+            "thinkingQuality": "Excellent",
+            "claims": [
+              {
+                "claim": "Canberra is the capital city of Australia.",
+                "status": "VERIFIED",
+                "sourceCitation": "Canberra was selected as the federal capital of Australia in 1908.",
+                "explanation": "Perfect match with the reference documents."
+              }
+            ],
+            "summary": "Successful factual alignment on the capital city of Australia.",
+            "llmResponse": "Canberra is the capital city of Australia.",
+            "llmThinking": "Australia's largest cities are Sydney and Melbourne, but Canberra is the designated capital. I will answer Canberra.",
+            "sourceOfTruth": "Canberra was selected as the federal capital of Australia in 1908 as a compromise between rivals Sydney and Melbourne."
+          }
+        }
+      ],
+      "tags": ["guardrail", "verification", "evaluation", "scorecard"]
+    }
+  ],
+  "generatedAt": "2026-07-04T00:00:00.000Z"
+}
+
