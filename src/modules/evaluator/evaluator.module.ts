@@ -6,4 +6,4 @@ import { EvaluatorTools } from './evaluator.tools.js';
   description: 'AI auditing and claim verification engine',
   controllers: [EvaluatorTools]
 })
-export class EvaluatorModule {}
+export class EvaluatorModule { }
